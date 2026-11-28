@@ -5,8 +5,8 @@ const ScrollToTop: React.FC = () => {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    window.scrollTo(0, 0); // Rola para o topo
-  }, [pathname]); // Executa quando a rota muda
+    window.scrollTo(0, 0);
+  }, [pathname]);
 
   return null;
 };

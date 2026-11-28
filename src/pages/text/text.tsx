@@ -15,17 +15,14 @@ const TextComponent: React.FC<TextComponentProps> = ({ type, children = '' as Re
 
   useEffect(() => {
     if (textRef.current) {
-      // Inicia com o texto vazio
       textRef.current.innerText = '';
 
-      // Anima a opacidade do elemento
       gsap.fromTo(
         textRef.current,
         { opacity: 0 },
         { opacity: 1, duration: 1 }
       );
 
-      // Após 1 segundo, anima o texto preenchendo o elemento
       gsap.to(textRef.current, {
         text: { value: (children || '').toString(), delimiter: '' },
         duration: 2,

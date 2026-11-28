@@ -24,70 +24,11 @@ export const Body = styled.div`
   }
 `;
 
-export const ContainerSubA = styled.div`
-  width: 100%;
-  height: auto;
-  display: flex;
-  align-items: start;
-  flex-direction: row;
-  justify-content: center;
-  margin-bottom: 10vh;
-
-  @media (max-width: 1224px) {
-    margin-bottom: 0;
-    margin-top: 10vh;
-    width: auto;
-    height: auto;
-  }
-
-  @media (max-width: 768px) {
-    margin-top: 10vh;
-    width: 100%;
-    flex-direction: column;
-  }
-`;
-
-export const ContainerLeftA = styled.div`
-  width: 60%;
-  height: 100% !important;
-  color: white;
-  display: flex;
-  flex-direction: column;
-  justify-content: start;
-  align-items: start;
-  padding-top: 5rem;
-  padding-left: 7rem;
-  @media (max-width: 1224px) {
-    width: 100%;
-    height: auto !important;
-    align-items: start;
-    text-align: start;
-    margin-bottom: 1rem;
-  }
-`;
-
 export const TitleA = styled.h1`
   line-height: 1;
   color: #b6687c;
   margin: 0 !important;
   padding: 0 !important;
-`;
-
-export const TextoAContiner = styled.div`
-  height: 100% !important;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: start;
-  padding-right: 3rem;
-`;
-
-export const TextoA = styled.p`
-  line-height: 1;
-
-  @media (max-width: 1224px) {
-    font-size: 1.2rem !important;
-  }
 `;
 
 export const TextoB = styled.p`
@@ -105,116 +46,16 @@ export const TextoC = styled.p`
   }
 `;
 
-export const Stro = styled.strong``;
-
-export const ContainerRightA = styled.div`
-  width: 50%;
-  height: 100%;
-  display: flex;
-  justify-content: center;
-
-  @media (max-width: 1224px) {
-    height: auto;
-  }
-  @media (max-width: 768px) {
-    width: 70%;
-  }
-`;
-
-export const ImgFoto = styled.img`
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
-`;
-
 export const ImgFotoA = styled.img`
   width: 100%;
   object-fit: cover;
   object-position: end;
 `;
 
-export const ImgFotoB = styled.img`
-  width: 80%;
-  height: 80%;
-  object-position: end;
-`;
-
-export const SubContainer = styled.div`
-  width: 100%;
-  margin-top: 6vh;
-  margin-bottom: 10vh;
-  height: auto;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  color: white;
-`;
-
-export const SecaoInicialIcon = styled.img`
-  height: 2rem; /* 30% da largura do carrossel */
-  padding-right: 1rem;
-  padding-left: 1rem;
-`;
-
-export const SubTextContainer = styled.p`
-  width: 100%;
-  text-align: center;
-  margin-top: 3vh !important;
-
-  @media (max-width: 1224px) {
-    width: auto;
-  }
-`;
-export const SubTextContainerB = styled.p`
-  width: 100%;
-  margin-top: 3vh !important;
-  text-align: center;
-  color: #abfa16;
-  @media (max-width: 1224px) {
-    width: auto;
-  }
-`;
-
-export const BodyB = styled.div`
-  margin-top: 5vh;
-  width: auto;
-  height: auto;
-  padding-left: 7rem;
-  padding-right: 7rem;
-  color: white;
-  background-color: #252525;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-`;
-
-export const TitleB = styled.h1`
-  line-height: 1;
-  padding-top: 5vh;
-  padding-bottom: 5vh;
-  width: 100%;
-`;
-
 export const TitleC = styled.h1`
   line-height: 1;
   width: 100%;
   white-space: nowrap;
-`;
-
-export const BigCard = styled.div<Props>`
-  height: ${(props) => props.height || "80vh"};
-  width: 60vw;
-  margin-bottom: 10vh;
-  background-color: black;
-  border-radius: 21px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  padding: 4rem;
 `;
 
 export const ContainerBigCardFoto = styled.div`
@@ -230,18 +71,6 @@ export const ContainerBigCardFoto = styled.div`
     margin-bottom: 3vh;
     width: 100%;
   }
-`;
-
-export const ContainerBigCardFotoB = styled.div`
-  width: 100%;
-  display: flex;
-  justify-content: center;
-`;
-
-export const ImgBigCard = styled.img`
-  width: 100%;
-  object-fit: cover;
-  object-position: end;
 `;
 
 export const TopSectionCard = styled.div<Props>`
@@ -260,24 +89,6 @@ export const TopSectionCard = styled.div<Props>`
   }
 `;
 
-export const TopSectionCardB = styled.div`
-  width: 95%;
-  height: auto;
-  margin-top: 3vh;
-  display: flex;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-direction: row;
-  gap: 10px;
-`;
-
-export const CardlindText = styled.div<Props>`
-  height: ${(props) => props.height || "100%"};
-  width: 1px;
-
-  border: solid 2px #2f2e29;
-`;
 
 export const TextoAContinerBigCard = styled.div`
   width: 100%;
@@ -294,35 +105,6 @@ export const TextoAContinerBigCard = styled.div`
   }
 `;
 
-export const TextoBigCardSection = styled.div`
-  display: flex;
-  flex-direction: column;
-`;
-
-export const TitleBigcardB = styled.h1``;
-
-export const CardButton = styled(Button)`
-  background-color: #2f2e29 !important;
-  color: white !important;
-  border-radius: 40px !important;
-  text-transform: none !important;
-  font-weight: lighter !important;
-  width: 20vw;
-  font-size: 1.5rem !important;
-
-  @media (max-width: 1224px) {
-    width: 100%;
-  }
-`;
-
-export const TopSectionCardC = styled.div`
-  width: 100%;
-  margin-top: 3vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-`;
-
 export const BodyC = styled.div`
   width: auto;
   padding: 7rem;
@@ -335,14 +117,6 @@ export const BodyC = styled.div`
   @media (max-width: 768px) {
     padding: 1rem;
   }
-`;
-///
-export const VideoWrapper = styled.div`
-  width: 100vw;
-  height: 80vh;
-  margin-top: 2rem;
-  display: flex;
-  justify-content: center;
 `;
 
 export const GalleryContainer = styled.div`
@@ -367,9 +141,9 @@ export const GalleryCard = styled.div`
 
 export const Gallery = styled.div`
   display: grid;
-  grid-template-columns: repeat(6, 0.6fr); /* 40% smaller */
+  grid-template-columns: repeat(6, 0.6fr);
   grid-template-rows: auto;
-  gap: 6px; /* Adjust gap if needed */
+  gap: 6px;
   width: 60vw;
   & > div:nth-child(1) {
     grid-column: span 6;

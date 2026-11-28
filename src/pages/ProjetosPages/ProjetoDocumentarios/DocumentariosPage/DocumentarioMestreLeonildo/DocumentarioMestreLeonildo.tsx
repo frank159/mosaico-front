@@ -15,7 +15,6 @@ interface Video {
 
 const DocumentarioMestreLeonildo: React.FC = () => {
   const [fullScreenImage, setFullScreenImage] = useState<string | null>(null);
-  const [isMobile, setIsMobile] = useState(window.innerWidth <= 768);
   const [selectedVideo, setSelectedVideo] = useState<Video | null>(null);
   const [onLoading, setOnLoading] = useState(true);
 
@@ -51,14 +50,7 @@ const DocumentarioMestreLeonildo: React.FC = () => {
     src: "https://www.youtube.com/watch?v=MyoaMgpE5oc",
   };
 
-  useEffect(() => {
-    const handleResize = () => setIsMobile(window.innerWidth <= 768);
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
-
   const handleClose = () => setFullScreenImage(null);
-  // Nova versão pra imagem flutuante
 
   return (
     <S.MainContainer>

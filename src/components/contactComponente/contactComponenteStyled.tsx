@@ -7,16 +7,16 @@ interface ContainerProps {
   textColor?: string;
 }
 
-export const ContactSectionContainer = styled(Container)<ContainerProps>`
+export const ContactSectionContainer = styled(Container) <ContainerProps>`
   display: flex;
   justify-content: center;
   align-items: center;
-  /* "&&" força maior precedência das regras sobre o estilo padrão do MUI */
+
   && {
   background-color: ${({ backgroundColor }) => backgroundColor || '#fff'};
   color: ${({ textColor }) => textColor || '#000'};
   min-height: 100vh;
-  padding: 0; /* Remove o padding padrão do MUI Container, se desejar */
+  padding: 0;
   }
 `;
 
@@ -91,8 +91,8 @@ export const Cainteiner2 = styled.div`
   }
 `;
 
-export const ButtonSubmit = styled(Button)<ContainerProps>`
-    background-color: ${(prop)=> (prop.buttonColor) } !important;
+export const ButtonSubmit = styled(Button) <ContainerProps>`
+    background-color: ${(prop) => (prop.buttonColor)} !important;
 `;
 
 export const Input = styled(TextField)`

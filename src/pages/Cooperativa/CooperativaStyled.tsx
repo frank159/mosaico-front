@@ -1,8 +1,6 @@
 import { Button } from "@mui/material";
-import { motion } from "motion/react";
 import styled from "styled-components";
 
-// Containers principais
 export const MainContainer = styled.div`
   overflow-x: hidden;
   overflow-y: hidden;
@@ -52,7 +50,7 @@ export const LogoImg = styled.img`
   }
 `;
 
-// Texto de apresentação
+
 export const SecaoTexto = styled.div`
   width: auto;
   height: auto;
@@ -147,7 +145,7 @@ export const RightTextA = styled.h1`
 
 export const Stro = styled.strong``;
 
-// Apresentação Homero
+
 export const SecaoApresentacao = styled.div`
   width: auto;
   height: auto;
@@ -215,7 +213,7 @@ export const ImgStyled = styled.img<{ isMobile: boolean }>`
   `}
 `;
 
-// Overlay Homero
+
 export const OverlayContainer = styled.div<{ $isMobile?: boolean }>`
   display: flex;
   align-items: center;
@@ -324,7 +322,7 @@ export const SaibaMaisButton = styled(Button)`
   }
 `;
 
-// Filmes/Produções
+
 export const MoviesContainer = styled.div`
   width: 100%;
   background-repeat: repeat-y;
@@ -425,12 +423,6 @@ export const MovieButton = styled(Button)`
   }
 `;
 
-export const LinhaHorizontal = styled.div`
-  width: auto;
-  height: 1px;
-  margin: 0 5rem 5rem 5rem;
-`;
-
 export const Title = styled.h1`
   color: white;
   width: 100%;
@@ -439,98 +431,3 @@ export const Title = styled.h1`
   margin-left: 8vh !important;
 `;
 
-// Carrossel (mantido para referência futura, mas simplificado)
-export const CarrocelSection = styled.div`
-  height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-`;
-
-export const CardCarrocel = styled.div`
-  width: 25vw;
-  background-color: #1f1d1d;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: white;
-  padding: 1vw;
-  border-radius: 21px;
-`;
-
-export const CardCarrocelMotion = styled(motion.div)`
-  width: 25vw;
-  background-color: #1f1d1d;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: white;
-  padding: 1vw;
-  border-radius: 21px;
-`;
-
-export const CardCarrocelImg = styled.img`
-  width: 90%;
-  height: 50%;
-  margin-top: 1.5rem;
-  object-fit: cover;
-  object-position: bottom;
-`;
-
-export const CardCarrocelTitle = styled.h2`
-  padding: 0 !important;
-  margin: 0 !important;
-`;
-
-export const CardCarrocelText = styled.p`
-  font-size: 1rem !important;
-`;
-
-export const CardCarrocelLineContainer = styled.div`
-  height: 80%;
-  width: 1px;
-  border: solid 2px #2f2e29;
-`;
-
-export const CardCarrocelTextContainer = styled.div`
-  display: flex;
-  width: 90%;
-  height: 37%;
-  justify-content: space-between;
-  align-items: center;
-  flex-direction: row;
-  gap: 10px;
-`;
-
-export const ContainerCarrocelButton = styled.div`
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  height: 10%;
-`;
-
-export const CardCarrocelButton = styled(Button)`
-  background-color: #2f2e29 !important;
-  color: white !important;
-  border-radius: 40px !important;
-  text-transform: none !important;
-  font-weight: lighter !important;
-  width: 10vw !important;
-`;
-
-export const CarouselContainer = styled.div`
-  width: 100%;
-  overflow: hidden;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-top: 5vh;
-`;
-
-export const CardCarrocelContent = styled.div`
-  display: flex;
-  height: 90%;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: center;
-`;

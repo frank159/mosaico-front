@@ -27,17 +27,3 @@ export const AnimatedText = styled.div<AnimatedTextProps>`
   ${({ as }) => as === 'h2' && 'font-size: 24px;'}
   ${({ as }) => as === 'h3' && 'font-size: 20px;'}
 `;
-
-export const MainContainer = styled.div`
-    background: #C2CFB4;
-    display: flex;
-    flex-direction: column;
-    height: auto;
-    padding-top: 5vh;
-    padding: 80px;
-    position: relative;
-
-    @media (max-width: 768px) {
-        padding: 20px !important;  /* Ajuste de padding para mobile */
-    }
-`;

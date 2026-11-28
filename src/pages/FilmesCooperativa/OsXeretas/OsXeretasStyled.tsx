@@ -86,13 +86,6 @@ export const TextoA = styled.p`
   }
 `;
 
-export const TextoB = styled.p`
-  margin-top: 2rem !important;
-  @media (max-width: 1224px) {
-    font-size: 1.2rem !important;
-  }
-`;
-
 export const TextoC = styled.p`
   margin-top: 2rem !important;
   font-size: 1.2rem !important;
@@ -100,8 +93,6 @@ export const TextoC = styled.p`
     font-size: 1rem !important;
   }
 `;
-
-export const Stro = styled.strong``;
 
 export const ContainerRightA = styled.div`
   width: 50%;
@@ -123,170 +114,10 @@ export const ImgFoto = styled.img`
   object-position: end;
 `;
 
-export const ImgFotoA = styled.img`
-  width: 100%;
-  object-fit: cover;
-  object-position: end;
-`;
-
-export const ImgFotoB = styled.img`
-  width: 80%;
-  height: 80%;
-  object-position: end;
-`;
-
-export const SubContainer = styled.div`
-  width: 100%;
-  height: 25vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: white;
-`;
-
-export const SubTextContainer = styled.p`
-  width: 55%;
-  text-align: center;
-
-  @media (max-width: 1224px) {
-    width: auto;
-    text-align: start;
-  }
-`;
-
-export const BodyB = styled.div`
-  margin-top: 5vh;
-  width: auto;
-  height: auto;
-  padding-left: 7rem;
-  padding-right: 7rem;
-  color: white;
-  background-color: #252525;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-`;
-
-export const TitleB = styled.h1`
-  line-height: 1;
-  padding-top: 5vh;
-  padding-bottom: 5vh;
-  width: 100%;
-`;
-
 export const TitleC = styled.h1`
   line-height: 1;
   width: 100%;
   white-space: nowrap;
-`;
-
-export const BigCard = styled.div<Props>`
-  height: ${(props) => props.height || "80vh"};
-  width: 60vw;
-  margin-bottom: 10vh;
-  background-color: black;
-  border-radius: 21px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  padding: 4rem;
-`;
-
-export const ContainerBigCardFoto = styled.div`
-  width: 100%;
-  display: flex;
-  justify-content: center;
-
-  @media (max-width: 1224px) {
-    width: 100%;
-    margin-bottom: 3vh;
-  }
-`;
-
-export const ContainerBigCardFotoB = styled.div`
-  width: 100%;
-  display: flex;
-  justify-content: center;
-`;
-
-export const ImgBigCard = styled.img`
-  width: 100%;
-  object-fit: cover;
-  object-position: end;
-`;
-
-export const TopSectionCard = styled.div<Props>`
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: row;
-
-  @media (max-width: 1224px) {
-    flex-direction: ${(props) =>
-      props.InvertCard ? "column-reverse" : "column"};
-    gap: 1vh;
-  }
-`;
-
-export const TopSectionCardB = styled.div`
-  width: 95%;
-  height: auto;
-  margin-top: 3vh;
-  display: flex;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-direction: row;
-  gap: 10px;
-`;
-
-export const CardlindText = styled.div<Props>`
-  height: ${(props) => props.height || "100%"};
-  width: 1px;
-
-  border: solid 2px #2f2e29;
-`;
-
-export const TextoAContinerBigCard = styled.div`
-  width: auto;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: start;
-  align-items: start;
-  padding-left: 1rem;
-`;
-
-export const TextoBigCardSection = styled.div`
-  display: flex;
-  flex-direction: column;
-`;
-
-export const TitleBigcardB = styled.h1``;
-
-export const CardButton = styled(Button)`
-  background-color: #2f2e29 !important;
-  color: white !important;
-  border-radius: 40px !important;
-  text-transform: none !important;
-  font-weight: lighter !important;
-  width: 20vw;
-  font-size: 1.5rem !important;
-
-  @media (max-width: 1224px) {
-    width: 100%;
-  }
-`;
-
-export const TopSectionCardC = styled.div`
-  width: 100%;
-  margin-top: 3vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 `;
 
 export const BodyC = styled.div`
@@ -308,14 +139,6 @@ export const BodyC = styled.div`
   }
 `;
 
-export const VideoWrapper = styled.div`
-  width: 100vw;
-  height: 80vh;
-  margin-top: 2rem;
-  display: flex;
-  justify-content: center;
-`;
-
 export const Galeria = styled.div`
   display: flex;
   padding-top: 5rem;
@@ -323,28 +146,6 @@ export const Galeria = styled.div`
   width: 100%;
   justify-content: center;
   align-items: center;
-`;
-
-export const Img = styled.img`
-  width: 25rem;
-  transition: 0.8s;
-
-  @media (max-width: 1224px) {
-    margin-top: 2rem;
-    align-items: start;
-    flex-direction: column;
-    width: 20rem;
-  }
-`;
-
-export const GalleryContainer = styled.div`
-  padding: 7rem;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  @media (max-width: 1224px) {
-    padding: 2rem;
-  }
 `;
 
 export const GalleryCard = styled.div`
@@ -359,9 +160,9 @@ export const GalleryCard = styled.div`
 
 export const Gallery = styled.div`
   display: grid;
-  grid-template-columns: repeat(4, 0.6fr); /* 40% smaller */
+  grid-template-columns: repeat(4, 0.6fr); 
   grid-template-rows: auto;
-  gap: 6px; /* Adjust gap if needed */
+  gap: 6px; 
   width: 60vw;
   & > div:nth-child(1) {
     grid-column: span 4;
@@ -397,7 +198,7 @@ export const Gallery = styled.div`
     gap: 12px;
     & > div {
       width: 90%;
-      /* Garantir que todas as imagens tenham o mesmo tamanho */
+      
       aspect-ratio: 1/1;
       display: flex;
       align-items: center;

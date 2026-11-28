@@ -15,7 +15,7 @@ const Header: React.FC = () => {
   const navigate = useNavigate();
   const { pathname } = useLocation();
 
-  const isMobile = useMediaQuery("(max-width:720px)"); // detecta mobile
+  const isMobile = useMediaQuery("(max-width:720px)");
 
   const getActiveIndex = (path: string) => {
     if (path.endsWith("/Ceepa") || /^\/projeto-\w+/.test(path)) return 2;
@@ -74,11 +74,11 @@ const Header: React.FC = () => {
   }, []);
 
   return (
-    <Container isVisible={isVisible}>
+    <Container $isVisible={isVisible}>
       <ElementsWrapper>
         <Element
           ref={ref0}
-          isActive={activeIndex === 0}
+          $isActive={activeIndex === 0}
           onClick={() => {
             setActiveIndex(0);
             navigate("/Cooperativa");
@@ -87,13 +87,13 @@ const Header: React.FC = () => {
           <StyledImg
             src="https://res.cloudinary.com/djg8c78mb/image/upload/v1746324711/cooperativa_lvklpg.png"
             alt="Cooperativa"
-            isActive={activeIndex === 0}
+            $isActive={activeIndex === 0}
           />
         </Element>
 
         <Element
           ref={ref1}
-          isActive={activeIndex === 1}
+          $isActive={activeIndex === 1}
           onClick={() => {
             setActiveIndex(1);
             navigate("/");
@@ -102,13 +102,13 @@ const Header: React.FC = () => {
           <StyledImg
             src="https://res.cloudinary.com/djg8c78mb/image/upload/v1746324730/mosaicoIconeMonoW_sqiexp.png"
             alt="Mosaico"
-            isActive={activeIndex === 1}
+            $isActive={activeIndex === 1}
           />
         </Element>
 
         <Element
           ref={ref2}
-          isActive={activeIndex === 2}
+          $isActive={activeIndex === 2}
           onClick={() => {
             setActiveIndex(2);
             navigate("/CAP");
@@ -117,7 +117,7 @@ const Header: React.FC = () => {
           <StyledImg
             src="https://res.cloudinary.com/djg8c78mb/image/upload/v1746324728/logotipoCAP_cc0xev.png"
             alt="CAP"
-            isActive={activeIndex === 2}
+            $isActive={activeIndex === 2}
           />
         </Element>
       </ElementsWrapper>

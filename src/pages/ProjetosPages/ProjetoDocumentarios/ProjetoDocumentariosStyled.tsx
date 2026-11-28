@@ -88,13 +88,3 @@ export const MovieButton = styled(Button)`
     width: 40% !important;
   }
 `;
-
-export const CardImgAltProjeto = styled.div`
-  width: 100%;
-  height: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: #314536;
-  color: white;
-`;

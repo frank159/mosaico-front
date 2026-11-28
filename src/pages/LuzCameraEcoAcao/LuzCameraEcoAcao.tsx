@@ -4,6 +4,7 @@ import Footer from "../../components/footer/footer";
 import ContactSection from "../../components/contactComponente/contactComponente";
 import useImagesLoaded from "../../hooks/useImagesLoaded";
 import LoadingOverlay from "../../components/LoadingComponente/Loading";
+import ScrollToTop from "../../components/ScrollToTop/ScrollToTop";
 
 const logoEcoacao =
   "https://res.cloudinary.com/djg8c78mb/image/upload/v1746324711/ecoa%C3%A7%C3%A3o_k7uwq9.png";
@@ -44,7 +45,6 @@ const plantinha =
 const cooperativa =
   "https://res.cloudinary.com/djg8c78mb/image/upload/v1746324713/cooperativaLogo_yycsv7.png";
 
-//teste
 const LuzCameraEcoAcaoPage: React.FC = () => {
   const handleClick = () => {
     window.open("https://www.graciosapictures.com", "_blank");
@@ -98,7 +98,6 @@ const LuzCameraEcoAcaoPage: React.FC = () => {
     }
   }, [allImagesLoaded]);
 
-  //teste
   useEffect(() => {
     setIsMobile(window.innerWidth <= 768);
     const updateDimensions = () => {
@@ -116,6 +115,7 @@ const LuzCameraEcoAcaoPage: React.FC = () => {
 
   return (
     <S.MainContainer>
+      <ScrollToTop />
       {onLoading && <LoadingOverlay />}
       <S.InicialSecao>
         <S.LogoEcoacao src={logoEcoacao} alt="logoEcoacao" />

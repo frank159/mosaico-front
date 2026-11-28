@@ -73,7 +73,6 @@ const OsXeretas: React.FC = () => {
   }, []);
 
   const handleExpand = (src: string) => {
-    // Só permite expandir se não for mobile
     if (!isMobile) setFullScreenImage(src);
   };
   const handleClose = () => setFullScreenImage(null);

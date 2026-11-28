@@ -20,7 +20,7 @@ const useImagesLoaded = (imageUrls: string[]) => {
         if (!isCancelled) setLoaded(true);
       })
       .catch(() => {
-        if (!isCancelled) setLoaded(true); // mesmo se alguma falhar, considera como "terminado"
+        if (!isCancelled) setLoaded(true);
       });
 
     return () => {

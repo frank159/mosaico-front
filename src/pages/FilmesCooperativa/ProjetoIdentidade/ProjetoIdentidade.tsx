@@ -152,8 +152,6 @@ const ProjetoIdentidade: React.FC = () => {
     title: "O Brasil de Saint Hilaire",
     src: SaintHilaire,
   };
-
-  // Galerias com seus respectivos vídeos
   const saintGallery: Gallery = {
     images: [
       saint1,
@@ -168,7 +166,7 @@ const ProjetoIdentidade: React.FC = () => {
       saint10,
       saint11,
     ],
-    video: SaintHilaireVideo, // Esta galeria não tem vídeo específico
+    video: SaintHilaireVideo,
   };
 
   const saoGoncaloGallery: Gallery = {
@@ -182,16 +180,14 @@ const ProjetoIdentidade: React.FC = () => {
       SAO_GONÇALO7,
       SAO_GONÇALO8,
     ],
-    video: saoGoncaloVideo, // Esta galeria tem vídeo específico
+    video: saoGoncaloVideo,
   };
 
-  // Função para bloquear a rolagem
   const blockScroll = () => {
     document.body.style.overflow = "hidden";
     document.body.style.paddingRight = "17px";
   };
 
-  // Função para liberar a rolagem
   const allowScroll = () => {
     document.body.style.overflow = "auto";
     document.body.style.paddingRight = "0";
@@ -215,7 +211,6 @@ const ProjetoIdentidade: React.FC = () => {
     }
   };
 
-  // Efeito para bloquear/liberar rolagem quando o modal/vídeo abrir/fechar
   useEffect(() => {
     if (isModalOpen || selectedVideo || fullScreenImage) {
       blockScroll();
@@ -228,12 +223,10 @@ const ProjetoIdentidade: React.FC = () => {
     };
   }, [isModalOpen, selectedVideo, fullScreenImage]);
 
-  // Função para fechar vídeo
   const closeVideo = () => {
     setSelectedVideo(null);
   };
 
-  // Função para fechar tela cheia
   const closeFullScreen = () => {
     setFullScreenImage(null);
   };
@@ -534,7 +527,6 @@ const ProjetoIdentidade: React.FC = () => {
               />
             ))}
 
-            {/* Exibir vídeo específico da galeria se existir */}
             {currentGallery.video && (
               <S.VideoContainer>
                 <S.VideoGrid>
