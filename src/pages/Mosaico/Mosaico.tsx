@@ -10,18 +10,15 @@ import Mosaico from "./MosaicoPage/MosaicoPage";
 import useImagesLoaded from "../../hooks/useImagesLoaded";
 import LoadingOverlay from "../../components/LoadingComponente/Loading";
 
-// Logos and icons
 const mosaicoLogo =
   "https://res.cloudinary.com/djg8c78mb/image/upload/v1746325589/MOSAICO_n2quff.png";
 const mosaicoCirculoLogo =
   "https://res.cloudinary.com/djg8c78mb/image/upload/v1746325589/MOSAICO_CIRCULO_rqlgqq.png";
 
 const MosaicoPage: React.FC = () => {
-  // Refs for audio and video elements
   const videoRef = useRef<HTMLVideoElement>(null);
   const audioRef = useRef<HTMLAudioElement>(null);
 
-  // UI state
   const [isHovered, setIsHovered] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
   const [initialAnimate, setInitialAnimate] = useState(true);
@@ -71,7 +68,6 @@ const MosaicoPage: React.FC = () => {
     }
   }, [initialAnimate, isHovered, isPlaying, isMobile]);
 
-  // Auto-play/pause video when 50% in viewport
   useEffect(() => {
     const videoEl = videoRef.current;
     if (!videoEl) return;
@@ -84,7 +80,6 @@ const MosaicoPage: React.FC = () => {
     return () => observer.disconnect();
   }, []);
 
-  // Toggle audio play/pause
   const handlePlayPause = () => {
     if (!audioRef.current) return;
     setInitialAnimate(false);
@@ -92,7 +87,6 @@ const MosaicoPage: React.FC = () => {
     setIsPlaying(!isPlaying);
   };
 
-  // On mobile, clicking logo toggles play icon visibility
   const handleLogoClick = () => {
     handlePlayPause();
     if (isMobile) setShowIconMobile((prev) => !prev);

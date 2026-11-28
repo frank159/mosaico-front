@@ -36,7 +36,7 @@ export const InicialSecao1 = styled.div`
   justify-content: end;
   align-items: center;
   flex-direction: row;
-  /* min-height: 100vh;  */
+  
   margin-bottom: 15vh;
   padding: 3rem;
   @media (max-height: 820px) {
@@ -46,7 +46,7 @@ export const InicialSecao1 = styled.div`
   @media (max-width: 768px) {
     justify-content: center;
     margin-top: 15vh;
-    min-height: auto; /* Allow it to grow based on content */
+    min-height: auto; 
   }
 `;
 
@@ -75,20 +75,6 @@ export const TituloVertical = styled.h1`
   }
 `;
 
-export const SecaoTexto1 = styled.div`
-  background-color: #141c16;
-  padding-top: 7vh;
-  width: 100%;
-`;
-
-export const Texto1 = styled.div`
-  color: #c2cfb4;
-  font-weight: bolder;
-  font-style: italic;
-  font-size: 2rem;
-  margin-left: 4vw;
-`;
-
 export const Texto2 = styled.h1`
   color: #141c16;
   margin-top: 6vh !important;
@@ -100,12 +86,6 @@ export const Texto2 = styled.h1`
   @media (max-width: 1224px) {
     font-size: 2.5rem !important;
   }
-`;
-
-export const TextoSub1 = styled.div`
-  color: white;
-  font-size: 1.6rem;
-  margin-left: 5vw;
 `;
 
 export const SecSecao = styled.div`
@@ -121,11 +101,11 @@ export const QuarSecao = styled.div`
   margin-top: 10vh;
   margin-bottom: 10vh;
   display: flex;
-  flex-direction: column; /* Stack children vertically */
+  flex-direction: column; 
   justify-content: center;
   align-items: center;
-  position: relative; /* Ensure child elements are positioned relative to this container */
-  height: auto; /* Allow height to adjust dynamically based on content */
+  position: relative; 
+  height: auto; 
 `;
 
 export const QuinSecao = styled.div`
@@ -143,15 +123,15 @@ export const QuinSecaoContainer = styled.div`
   width: 100%;
   background-color: red;
   grid-template-columns: repeat(3, 1fr);
-  gap: 0; /* Remove gap to use borders for separation */
+  gap: 0; 
   justify-items: center;
   align-items: start;
   margin-top: 15vh;
   margin-bottom: 15vh;
 
   @media (max-width: 1224px) {
-    grid-template-columns: 1fr; /* Stack items vertically on smaller screens */
-    align-items: center; /* Center items in the column layout */
+    grid-template-columns: 1fr; 
+    align-items: center; 
   }
 `;
 
@@ -166,7 +146,7 @@ export const Card3 = styled.div<{
   height: 100%;
   flex: 1;
   width: 100%;
-  padding: 4rem 2rem; // Reduzido o padding
+  padding: 4rem 2rem; 
   box-sizing: border-box;
 
   &:not(:last-child) {
@@ -182,37 +162,18 @@ export const Card3 = styled.div<{
 
 export const Card3Text = styled.p`
   color: white;
-  font-size: 1.1rem !important; // Reduzido o tamanho da fonte
+  font-size: 1.1rem !important; 
   text-align: start !important;
   width: 100% !important;
   height: auto;
   box-sizing: border-box;
-  word-break: break-word; // Garante quebra de linha
+  word-break: break-word; 
 
   @media (max-width: 1220px) {
     font-size: 1rem !important;
   }
   @media (max-width: 768px) {
     font-size: 0.95rem !important;
-  }
-`;
-
-export const Card4 = styled.div`
-  margin-top: 3rem;
-  background-color: black;
-  display: flex;
-  flex-direction: column;
-  justify-content: start;
-  align-items: center;
-  width: 76.5vw;
-  height: 58vh;
-`;
-
-export const TextLink = styled.span`
-  font-size: 1rem !important;
-
-  @media (max-width: 768px) {
-    font-size: 0.6rem !important;
   }
 `;
 
@@ -229,42 +190,11 @@ export const ButtonCard = styled(Button)`
   font-weight: bolder !important;
   font-family: "Arsenal", sans-serif !important;
   &:hover {
-    background-color: #1e2e23 !important; /* Slightly darker shade for hover */
+    background-color: #1e2e23 !important; 
     transition: 0.3s ease-in-out;
   }
   @media (max-width: 1224px) {
     width: 60%;
-  }
-`;
-
-export const Card4Button = styled(Button)`
-  margin-top: 5vh !important;
-  margin-bottom: 2vh !important;
-  width: 80% !important;
-  display: flex !important;
-  flex-direction: column !important;
-  font-weight: bolder !important;
-  justify-content: center !important;
-  text-align: center !important;
-  align-items: center !important;
-  border-radius: 7px !important;
-  height: 8vh !important;
-  color: #c2cfb4 !important;
-  background-color: #253529 !important;
-  font-size: 15px !important;
-
-  &:hover {
-    transition: 0.6s;
-    border: 1px solid #c2cfb4;
-  }
-
-  &:hover ${TextLink} {
-    transition: 0.4s !important;
-    font-size: 18px !important;
-  }
-
-  @media (max-width: 1224px) {
-    width: 60vw !important;
   }
 `;
 
@@ -285,29 +215,6 @@ export const Card4Section = styled.div`
   justify-content: end;
 `;
 
-export const LogoFundacao = styled.p`
-  height: 10vh;
-  width: 20vh;
-  background-color: #4e5c2c;
-  display: flex;
-  font-size: 1.2rem !important;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  border-radius: 50px;
-`;
-
-export const Card4Text = styled.div`
-  width: 100%;
-  font-size: 1.2rem;
-  color: white;
-  text-align: center;
-  margin-top: 3vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-`;
-
 interface PropCard {
   width?: string;
 }
@@ -320,14 +227,14 @@ export const Card4LogoImg = styled.img<PropCard>`
   }
 `;
 
-// export const Card3Text = styled.p`
-//   color: white;
-//   font-size: 1.2rem !important;
-//   text-align: start !important;
-//   width: 100% !important;
-//   height: auto;
-//   box-sizing: border-box;
-// `;
+
+
+
+
+
+
+
+
 
 export const SubTitleCard3 = styled.div`
   color: white;
@@ -529,12 +436,6 @@ export const TextoInicial = styled.p`
   padding-right: 1rem;
 `;
 
-export const Hr = styled.hr`
-  margin-top: 7vh;
-  width: 97%;
-  border: 1px solid #1a3f136c;
-`;
-
 export const SubTitle = styled.p`
   color: #141c16;
   margin-top: 16vh !important;
@@ -568,8 +469,8 @@ export const MinCardText = styled.p`
   padding-left: 6rem;
   padding-right: 1rem;
   color: #ffffff;
-  white-space: normal; /* Permite quebra de linha */
-  word-break: break-word; /* Quebra palavras longas */
+  white-space: normal; 
+  word-break: break-word; 
   font-size: 1.1rem !important;
 
   @media (max-width: 1720px) {
@@ -580,12 +481,6 @@ export const MinCardText = styled.p`
     font-size: 0.95rem !important;
     padding-right: 0.5rem;
   }
-`;
-
-export const MinCardText1 = styled.div`
-  font-size: 1.4rem;
-  font-weight: bolder;
-  color: #ffffff;
 `;
 
 export const MiniCardContainer = styled.div`
@@ -633,31 +528,6 @@ export const MiniCard = styled.div`
   }
 `;
 
-export const MiniCard1 = styled.div`
-  display: flex;
-  flex-direction: row;
-  justify-content: start;
-  align-items: center;
-  height: 7vh;
-  padding-left: 7rem;
-  padding-right: 1rem;
-  background-color: #141c16;
-  position: relative;
-  border-radius: 50px;
-  z-index: 0;
-`;
-
-export const SubtextSection = styled.div`
-  margin-top: 5vh;
-  width: 100%;
-  color: #e4e6da;
-  font-size: 1.8em;
-  font-weight: bold !important;
-  display: flex;
-  justify-content: center;
-  font-weight: lighter;
-`;
-
 export const LongCardContainer = styled.div`
   display: flex;
   justify-content: center;
@@ -686,52 +556,34 @@ export const LongCardIcon = styled.img`
   margin: 1rem;
 `;
 
-export const Faixa = styled.div`
-  width: 100%;
-  height: 40vh;
-  background-color: #4e5c2c;
-  margin-top: 6vh;
-`;
-
 export const BigCardContainer = styled.div`
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: auto; /* Adjust height dynamically based on content */
+  height: auto; 
 `;
 
 export const BigCard = styled.div`
   width: 100%;
   display: flex;
-  flex-direction: column; /* Stack content vertically */
+  flex-direction: column; 
   justify-content: center;
   align-items: center;
   position: relative;
-  height: auto; /* Allow height to adjust dynamically */
-  padding: 2rem; /* Add padding for spacing */
-  box-sizing: border-box; /* Include padding in width and height calculations */
-`;
-
-export const BigCardIcon = styled.img`
-  height: 25vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  position: absolute;
-  left: -1rem;
-  top: -2rem;
-  z-index: 1;
+  height: auto; 
+  padding: 2rem; 
+  box-sizing: border-box; 
 `;
 
 export const BigIconTextCard = styled.p`
-  font-size: 10rem !important; /* Adjust font size as needed */
+  font-size: 10rem !important; 
   font-style: italic;
   color: rgba(78, 92, 44, 1);
   font-weight: bolder;
   font-family: "Arimo", sans-serif;
   text-align: center;
-  margin-bottom: 1rem; /* Add spacing below the icon */
+  margin-bottom: 1rem; 
   position: absolute;
   left: 1%;
   top: 0;
@@ -742,14 +594,10 @@ export const BigIconTextCard = styled.p`
   }
 `;
 
-export const BigCardTextSection = styled.div`
-  width: 100%;
-`;
-
 export const BigCardTitle = styled.h2`
   color: #000000;
   text-align: start;
-  margin-bottom: 1rem; /* Add spacing below the title */
+  margin-bottom: 1rem; 
   z-index: 10;
 `;
 
@@ -759,7 +607,7 @@ export const BigCardTextContainer = styled.div`
   justify-content: center;
   align-items: start;
   width: 100%;
-  height: auto; /* Adjust height dynamically based on content */
+  height: auto; 
   padding-left: 4rem;
   padding-right: 4rem;
   box-sizing: border-box;
@@ -775,104 +623,8 @@ export const BigCardText = styled.p`
   color: #000000;
   text-align: start;
   z-index: 10;
-
-  margin-bottom: 1rem; /* Add spacing below the text */
-`;
-
-export const TercSecao = styled.div`
-  background-color: #c2cfb4;
-  width: 100%;
-  height: 120vh;
-  display: flex;
-  flex-direction: column;
-
-  position: relative;
-`;
-
-export const FullImg = styled.img`
-  background-color: #c2cfba;
-  width: 100%;
-  height: 70vh;
-  display: flex;
-  flex-direction: column;
-
-  position: relative;
-`;
-
-export const TercSecaoTitle = styled.div`
-  color: #141c16;
-  font-size: 2rem;
-  font-style: italic;
-  font-weight: bolder;
-  padding: 4rem 4rem 1rem 4rem;
-`;
-
-export const TercSecaoText = styled.div`
-  color: #141c16;
-  font-size: 1.6rem;
-  z-index: 110;
-  font-weight: lighter;
-  padding: 0rem 4rem 0rem 4rem;
-`;
-
-export const LogoTercSecao = styled.img``;
-
-export const TercSecaoSubText = styled.div`
-  margin-top: 5vh;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  font-size: 1.3rem;
-  font-weight: bolder;
-`;
-
-export const FormContainer = styled.div`
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  margin-top: 2vh;
-`;
-
-export const TercSecaoSubInput = styled(TextField)``;
-
-export const TercSecaoSubButton = styled(Button)`
-  height: 100%;
-  width: 5vw !important;
-  background-color: #253529 !important;
-  color: #ffffff !important;
-  transition: all 0.3s ease-in-out !important;
-
-  &:hover {
-    background-color: #222c24 !important;
-  }
-  &:active {
-    font-size: 1.1rem !important; // Aumenta 10% o tamanho da fonte
-    background-color: #253529 !important;
-  }
-`;
-
-export const Logao = styled.img`
-  height: 50vh;
-  opacity: 0.2;
-  z-index: 0;
-
-  position: absolute;
-  transform: translate(-50%, -50%);
-
-  left: 50%;
-  bottom: 10%;
-`;
-
-export const Divider = styled.div`
-  width: 100%;
-  height: 1px;
-  background-color: #c2c2c2;
-  margin: 2rem 0;
-`;
+  margin-bottom: 1rem; 
+  `;
 
 export const ContactInfoContainer = styled.div`
   margin-top: 3vh;
@@ -888,12 +640,6 @@ export const ContactInfoContainer = styled.div`
 `;
 
 export const ContactInfo = styled.div``;
-
-export const Icon = styled.img`
-  width: 1.5rem;
-  height: 1.5rem;
-  margin-right: 0.5rem;
-`;
 
 export const BoldText = styled.span<{ underline?: boolean }>`
   font-weight: bold;

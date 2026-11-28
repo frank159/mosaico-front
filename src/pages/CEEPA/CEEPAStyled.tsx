@@ -14,75 +14,10 @@ export const Container = styled.div`
   width: 100%;
 `;
 
-export const TESTE = styled.div``;
-
-export const MosaicoWrapper = styled.div`
-  position: relative;
-
-  &::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 150px;
-    background: linear-gradient(
-      to top,
-      rgba(0, 0, 0, 0.5) 0%,
-      rgba(0, 0, 0, 0.3) 50%,
-      rgba(0, 0, 0, 0) 100%
-    );
-    pointer-events: none;
-    z-index: 1;
-  }
-`;
-
-export const Hr = styled.hr`
-  margin-top: 7vh;
-  width: 97%;
-  border: 1px solid #1a3f136c;
-`;
-
-export const ImgBuner = styled.img`
-  width: 100%;
-`;
-
-export const LocalIcon = styled.img`
-  width: 1.2rem;
-  margin-right: 0.7rem;
-`;
-
-export const ImgBuner2 = styled.img`
-  width: 100%;
-`;
-
-export const FinalTextContainer = styled.div``;
-
-export const FinalContainer = styled.div`
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-`;
-
 interface Props {
   src?: string;
 }
 
-export const ImgContainer2 = styled.div<Props>`
-  position: relative;
-  height: 100%;
-  width: 100%;
-  height: 100vh; /* ou a altura desejada */
-  background-image: url(${(props) => props.src});
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-`;
 
 export const Body = styled.div`
   height: auto;
@@ -91,44 +26,6 @@ export const Body = styled.div`
   display: flex;
   flex-direction: column;
   z-index: 10;
-`;
-
-export const Title = styled.div`
-  width: 100%;
-  font-size: 2.2rem;
-  font-style: italic;
-  margin-left: 4vw;
-  margin-right: 4vw;
-  margin-top: 2vw;
-`;
-
-export const SubTitle = styled.div`
-  width: 100%;
-  font-size: 1.4rem;
-  display: flex;
-  justify-content: start;
-  align-items: center;
-  flex-direction: row;
-  margin-left: 4vw;
-  margin-right: 4vw;
-  font-style: italic;
-  color: #919191;
-`;
-
-export const ImgLogo = styled.img`
-  height: 15rem;
-  position: absolute;
-  top: -4.5%;
-  left: 5%;
-`;
-
-export const BodyText = styled.div`
-  margin-top: 6vh;
-  margin-left: 4vw;
-  margin-right: 4vw;
-
-  font-size: 1.5rem;
-  color: #141c16;
 `;
 
 export const BodyListCardContainer = styled.div`
@@ -164,22 +61,6 @@ export const Card = styled.div`
     width: 90vw;
     height: auto;
   }
-`;
-
-export const Line = styled.div`
-  width: 0.5rem; /* Define a largura da linha */
-  height: auto; /* Altura total ou personalizada */
-  background-color: #a71c13; /* Cor da linha */
-`;
-
-export const LineFinal = styled.div`
-  transform: translateX(-50%);
-  top: 50%;
-  left: 30%;
-  margin-right: 2rem;
-  width: 0.5rem; /* Define a largura da linha */
-  height: 30vh; /* Altura total ou personalizada */
-  background-color: #a71c13; /* Cor da linha */
 `;
 
 export const CardTitleContainer = styled.div``;
@@ -225,63 +106,19 @@ export const CardText = styled.div`
   width: 100% !important;
 `;
 
-export const Faixa = styled.div`
-  width: 100%;
-  height: 20vh;
-
-  margin-top: 4vh;
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-`;
-
-export const FaixaText = styled.div`
-  color: #141c16;
-  font-size: 1.3rem;
-  padding-left: 3rem;
-  padding-right: 3rem;  
-  z-index: 2;
-  text-align: center;
-  font-weight: bolder;
-
-  @media (max-width: 900px) {
-    padding-left: 1rem;
-    padding-right: 1rem;
-  }
-`;
-
-export const Esclamacao = styled.img`
-  height: 14rem;
-  position: absolute;
-  left: 50%;
-  z-index: 1;
-  transform: translateX(-50%);
-`;
-
-export const TitleFinalContainer = styled.div`
-  font-size: 1.7rem;
-  font-weight: bolder;
-  margin-bottom: 1rem;
-`;
-
-export const TextFinalContainer = styled.div`
-  font-size: 1.3rem;
-  font-weight: bolder;
-`;
 
 export const Galeria = styled.div`
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
-  width: 70%; // Alterado para 70% da largura
-  margin: 0 auto; // Centraliza o container
-  padding: 2rem 0; // Ajuste no padding
+  width: 70%; 
+  margin: 0 auto; 
+  padding: 2rem 0; 
   background-color: #e4ebdd;
   margin-bottom: 5rem;
 
   @media (max-width: 1224px) {
-    width: 85%; // Aumenta a porcentagem em telas menores
+    width: 85%; 
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -290,7 +127,7 @@ export const Galeria = styled.div`
   }
 
   @media (min-width: 1600px) {
-    max-width: 1200px; // Limita a largura máxima
+    max-width: 1200px; 
   }
 `;
 
@@ -299,7 +136,7 @@ export const Img = styled.img`
   height: 100%;
   object-fit: cover;
   transition: transform 0.3s ease;
-  aspect-ratio: 1/1; /* Mantém proporção quadrada */
+  aspect-ratio: 1/1; 
 
   &:hover {
     transform: scale(1.03);
@@ -307,7 +144,7 @@ export const Img = styled.img`
   }
 
   @media (max-width: 768px) {
-    aspect-ratio: 16/9; /* Proporção mais larga em mobile */
+    aspect-ratio: 16/9; 
   }
 `;
 
@@ -321,63 +158,6 @@ export const ImgContainer = styled.div`
     }
   }
 `;
-
-// export const VideoContainer = styled.div`
-//   width: 100%;
-//   padding: 4rem;
-//   display: flex;
-//   justify-content: center;
-//   margin-bottom: 5rem;
-// `;
-
-export const VideoContainerB = styled.div`
-  padding-left: 12rem;
-  display: flex;
-  width: 100%;
-  @media (max-width: 1224px) {
-    justify-content: center;
-    padding-left: 0;
-  }
-`;
-
-// export const VideoGrid = styled.div`
-//   display: grid;
-//   width: 80%;
-//   grid-template-columns: repeat(2, 1fr);
-//   gap: 2rem;
-//   margin: 0 auto;
-//   margin-left: 1.5rem;
-//   margin-right: 1.5rem;
-
-//   @media (max-width: 768px) {
-//     grid-template-columns: 1fr;
-//   }
-// `;
-
-// export const VideoCard = styled.div`
-//   cursor: pointer;
-//   transition: transform 0.3s ease;
-//   overflow: hidden;
-//   display: flex;
-//   flex-direction: column;
-
-//   &:hover {
-//     transform: translateY(-5px);
-//   }
-//   @media (max-width: 1224px) {
-//     justify-content: center;
-//     align-items: start;
-//   }
-// `;
-
-// export const VideoThumbnail = styled.div`
-//   position: relative;
-//   background: #000;
-//   height: 50vh;
-//   iframe {
-//     pointer-events: none;
-//   }
-// `;
 
 export const VideoContainer = styled.div`
   display: flex;
@@ -402,7 +182,7 @@ export const VideoGrid = styled.div`
 `;
 
 export const VideoCard = styled.div`
-  flex: 0 1 calc(45% - 1rem); /* ocupa metade da linha */
+  flex: 0 1 calc(45% - 1rem); 
   cursor: pointer;
   display: flex;
   flex-direction: column;
@@ -412,7 +192,7 @@ export const VideoCard = styled.div`
   }
 
   @media (max-width: 720px) {
-    flex: 0 1 100%; /* em telas menores: 1 por linha */
+    flex: 0 1 100%; 
   }
 `;
 
@@ -450,20 +230,6 @@ export const VideoThumbnailAlt = styled.div`
   }
 `;
 
-export const VideoThumbnailB = styled.div`
-  position: relative;
-  background: #000;
-  height: 50vh;
-  width: 40vw;
-  iframe {
-    pointer-events: none;
-  }
-
-  @media (max-width: 1224px) {
-    width: 100%;
-  }
-`;
-
 export const VideoCardTitle = styled.div`
   padding-bottom: 1.5rem;
   font-size: 1.5rem;
@@ -486,132 +252,6 @@ export const CloseButton = styled.button`
   &:hover {
     opacity: 0.8;
   }
-`;
-
-export const VideoWrapper = styled.div`
-  width: 100%;
-  height: 80%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin-top: 2rem;
-  background-color: #e4ebdd;
-  z-index: 10 !important;
-`;
-
-export const VideoTitle = styled.div`
-  width: 85%;
-  display: flex;
-  font-size: 1.7rem;
-  font-weight: bolder;
-  margin-top: 6vh;
-  margin-bottom: 2vh;
-  justify-content: start;
-  align-items: start;
-`;
-
-export const ButtonContainer = styled.div`
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-`;
-
-export const NavButton = styled.button`
-  pointer-events: all; /* Habilita cliques nos botões */
-  background-color: rgba(225, 225, 225, 0);
-  border: none;
-  color: #000000 !important;
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: 0.3s;
-
-  &:hover {
-    transition: 0.3s;
-    transform: scale(1.2);
-  }
-`;
-
-export const VideoWrapperA = styled.div`
-  width: 80vw;
-  height: 80vh;
-  margin-top: 2rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-`;
-
-export const ArrowLeft = styled(ArrowBackIosIcon)`
-  margin-left: 3rem;
-`;
-
-export const ArrowRight = styled(ArrowBackIosIcon)`
-  transform: rotate(-180deg);
-
-  margin-right: 3rem;
-`;
-
-export const TitleSection1 = styled.div`
-  font-size: 1.5rem;
-  font-weight: bolder;
-  font-style: italic;
-  color: #323d09;
-  font-family: "Montserrat", sans-serif;
-`;
-
-export const ProjectoSectionContainer = styled.div`
-  background-color: #c2cfb4;
-  width: 100%;
-`;
-
-export const ProjectoSection = styled.div`
-  background-color: #c2cfb4;
-  padding-top: 3vh;
-  padding-bottom: 3vh;
-  color: #141c16;
-  padding-left: 7rem;
-  padding-right: 7rem;
-  padding-bottom: 7rem;
-`;
-
-export const CardProjeto = styled.div`
-  background-color: #4e5c2c;
-  display: flex;
-  margin-top: 3vh;
-  justify-content: start;
-  align-items: start;
-  margin-right: 1vw;
-  flex-direction: column;
-  height: auto;
-  width: 100%;
-  transition: 0.3s;
-  border-radius: 10px;
-  padding-bottom: 2rem;
-  &:hover {
-    border: 1px solid #c2cfb4;
-    cursor: pointer;
-    transition: 0.6s;
-    transform: scale(1.05);
-  }
-`;
-
-export const CardMainContainer = styled.div`
-  background-color: #4e5c2c;
-  display: flex;
-  border-radius: 10px;
-
-  justify-content: start;
-  align-items: start;
-  margin-right: 1vw;
-  flex-direction: row;
-  height: auto;
-  width: 100%;
 `;
 
 export const InicialSecao = styled.section`
@@ -649,53 +289,18 @@ export const CardImgFremeProjetoA = styled.div`
 `;
 
 export const CardImgProjetoA = styled.img<Props>`
-  height: 100%; /* Faz com que a imagem preencha a altura do contêiner */
-  width: 100%; /* Faz com que a imagem preencha a largura do contêiner */
-  object-fit: cover; /* Garante que a imagem mantenha proporções e preencha o contêiner */
-  object-position: center; /* Centraliza a imagem dentro do contêiner */
+  height: 100%; 
+  width: 100%; 
+  object-fit: cover; 
+  object-position: center; 
 `;
 
 export const CardImgProjetoB = styled.img<Props>`
-  height: 100%; /* Faz com que a imagem preencha a altura do contêiner */
-  width: 100%; /* Faz com que a imagem preencha a largura do contêiner */
-  object-fit: cover; /* Garante que a imagem mantenha proporções e preencha o contêiner */
-  object-position: center; /* Centraliza a imagem dentro do contêiner */
+  height: 100%; 
+  width: 100%; 
+  object-fit: cover; 
+  object-position: center; 
   z-index: 0;
-`;
-
-export const CardImgProjeto = styled.img<Props>`
-  height: 100%; /* Faz com que a imagem preencha a altura do contêiner */
-  width: 100%; /* Faz com que a imagem preencha a largura do contêiner */
-  object-fit: cover; /* Garante que a imagem mantenha proporções e preencha o contêiner */
-  object-position: center; /* Centraliza a imagem dentro do contêiner */
-`;
-
-export const CardTextContainerProjeto = styled.div`
-  height: 100%;
-  margin-left: 1rem;
-  width: auto;
-  display: flex;
-  flex-direction: column;
-  padding-top: 2rem;
-`;
-
-export const CardTitleProjeto = styled.div`
-  font-size: 1.3rem;
-  margin-top: 0.5rem;
-  color: #c2cfb4;
-  font-family: "Montserrat", sans-serif;
-`;
-
-export const CardTextProjeto = styled.div`
-  color: #ffffff;
-  margin-top: 0.5rem;
-  font-size: 1.3rem;
-  word-spacing: 10px;
-`;
-
-export const LogoEcoacao = styled.img`
-  width: 17rem;
-  margin-bottom: 5vh;
 `;
 
 export const TitleSectio = styled.h1`
@@ -714,15 +319,6 @@ export const TitleInicial = styled.h1`
   @media (max-width: 1224px) {
     font-size: 6rem !important;
   }
-`;
-
-export const CardImgFremeProjeto = styled.div<Props>`
-  height: 26vh;
-  width: 100% !important;
-  padding-top: 2rem;
-  margin-left: 1rem;
-  overflow: hidden; /* Corta o conteúdo que exceder os limites do contêiner */
-  position: relative; /* Garante que o posicionamento seja relativo ao contêiner */
 `;
 
 export const TextoSubInicial = styled.p`
@@ -766,7 +362,7 @@ export const TextImgCardMain = styled.div`
 `;
 
 export const TextImgCard = styled.div`
-  position: relative; /* Necessário para que os pseudo-elementos se posicionem em relação a esse container */
+  position: relative; 
   width: 96%;
   height: 97%;
   padding-right: 3%;
@@ -780,7 +376,7 @@ export const TextImgCard = styled.div`
     flex-direction: column-reverse;
   }
 
-  /* Borda de cima: 96% da largura, alinhada à direita */
+  
   &::after {
     content: "";
     position: absolute;
@@ -809,34 +405,34 @@ export const TextImgCard = styled.div`
 `;
 
 export const ImgCard = styled.div`
-  position: relative; /* Necessário para o posicionamento absoluto do ::before */
+  position: relative; 
   height: 99%;
   width: 88%;
 
-  /* Borda esquerda com pequenas extensões para cima e para baixo */
-  /* Borda direita que não afeta os demais elementos */
+  
+  
   &::before {
     content: "";
-    position: absolute; /* Permite que a borda fique fixa na viewport */
+    position: absolute; 
     left: 0;
-    top: -100px; /* Faz a borda "vazar" um pouco para cima */
-    height: 140%; /* Ocupa a altura total da viewport */
+    top: -100px; 
+    height: 140%; 
     width: 2px;
     background: #c6baaf;
-    z-index: 0; /* Garante que fique sobre outros elementos, se necessário */
+    z-index: 0; 
   }
 
-  /* Borda direita que não afeta os demais elementos */
+  
   &::after {
     content: "";
-    position: absolute; /* Permite que a borda fique fixa na viewport */
+    position: absolute; 
     right: 0;
-    top: -60px; /* Faz a borda "vazar" um pouco para cima */
-    height: 120vh; /* Ocupa a altura total da viewport */
+    top: -60px; 
+    height: 120vh; 
 
     width: 2px;
     background: #c6baaf;
-    z-index: 0; /* Garante que fique sobre outros elementos, se necessário */
+    z-index: 0; 
   }
 `;
 
@@ -855,47 +451,15 @@ export const TextCard = styled.p`
 `;
 
 export const StyledListItem = styled.p`
-  list-style: none; /* Remove o marcador padrão */
+  list-style: none; 
   position: relative;
-  padding-left: 1.2em; /* Espaço para o marcador customizado */
+  padding-left: 1.2em;
   padding-right: 2rem;
   &::before {
     content: "•";
     position: absolute;
     left: 0;
     top: 0;
-    /* Ajuste o 'top' para alinhar verticalmente se necessário */
-  }
-`;
-
-// Adicione estas linhas no final do seu arquivo de estilos
-export const ReportVideoContainer = styled.div`
-  width: 100%;
-  padding: 4rem;
-  background-color: #e4ebdd;
-  margin-bottom: 5rem;
-`;
-
-export const ReportVideoGrid = styled.div`
-  display: flex;
-  flex-direction: column;
-  gap: 4rem;
-  max-width: 1200px;
-  margin: 0 auto;
-`;
-
-export const ReportVideoCard = styled.div`
-  cursor: pointer;
-  transition: transform 0.3s ease;
-  overflow: hidden;
-  margin-left: 1.5rem;
-  margin-right: 1.5rem;
-  &:hover {
-    transform: translateY(-5px);
-  }
-
-  &:hover {
-    transform: translateY(-5px);
   }
 `;
 
@@ -931,7 +495,7 @@ export const OrganisationCard = styled.ul`
 export const LinhaHorizontal = styled.div`
   width: 90%;
   height: 2px;
-  background-color: #c6baaf; /* Cor da linha */
+  background-color: #c6baaf;
   margin: 1rem 0;
   margin-bottom: 5rem;
 `;
@@ -952,7 +516,7 @@ export const CreditosContainer = styled.div`
   position: relative;
 
   @media (max-width: 768px) {
-    padding: 20px !important; /* Ajuste de padding para mobile */
+    padding: 20px !important;
   }
 `;
 

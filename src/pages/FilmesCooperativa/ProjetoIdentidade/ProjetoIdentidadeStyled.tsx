@@ -22,7 +22,7 @@ export const Body = styled.div`
   padding-right: 12rem;
 
   @media (max-width: 1224px) {
-    padding: 0 1rem !important; /* Reduz o padding lateral para telas pequenas */
+    padding: 0 1rem !important;
   }
 `;
 
@@ -99,8 +99,6 @@ export const TextoA = styled.p`
     font-size: 1.2rem !important;
   }
 `;
-
-export const Stro = styled.strong``;
 
 export const ContainerRightA = styled.div`
   height: auto;
@@ -229,12 +227,6 @@ export const ContainerBigCardFotoB = styled.div`
   justify-content: center;
 `;
 
-export const ImgBigCard = styled.img`
-  width: 100%;
-  object-fit: cover;
-  object-position: end;
-`;
-
 export const TopSectionCard = styled.div<Props>`
   width: 100%;
   display: flex;
@@ -244,7 +236,7 @@ export const TopSectionCard = styled.div<Props>`
 
   @media (max-width: 1224px) {
     flex-direction: ${(props) =>
-      props.InvertCard ? "column-reverse" : "column"};
+    props.InvertCard ? "column-reverse" : "column"};
   }
 `;
 
@@ -264,11 +256,11 @@ export const TopSectionCardB = styled.div`
 export const CardlindText = styled.div<Props>`
   width: 1px;
 
-  width: 0.3rem; /* Define a largura da linha */
-  height: 100%; /* Altura total ou personalizada */
+  width: 0.3rem;
+  height: 100%;
   border-radius: 10px;
-  background-color: #253529; /* Cor da linha */
-  position: absolute; /* Necessário para o tamanho máximo da linha */
+  background-color: #253529;
+  position: absolute;
   top: 0;
   bottom: 0;
 `;
@@ -341,17 +333,6 @@ export const BodyC = styled.div`
   @media (max-width: 768px) {
     padding-left: 1rem;
     padding-right: 1rem;
-  }
-`;
-
-export const VideoWrapper = styled.div`
-  width: 70%;
-  margin-top: 2rem;
-  display: flex;
-  justify-content: center;
-
-  @media (max-width: 1224px) {
-    width: 100%;
   }
 `;
 
@@ -452,10 +433,10 @@ export const VideoThumbnail = styled.div`
   height: 100%;
 `;
 
-// styled-components
+
 export const ContainerBigCardFotoZ = styled.div`
   width: 50%;
-  float: left; /* Adiciona float aqui também */
+  float: left;
   margin-right: 1rem;
 
   @media (max-width: 768px) {
@@ -469,7 +450,7 @@ export const ContainerBigCardFotoZ = styled.div`
 `;
 
 export const ImgFotoZ = styled.img`
-  width: 100%; /* Define uma largura fixa */
+  width: 100%;
   height: auto;
   object-fit: cover;
 
@@ -481,11 +462,11 @@ export const ImgFotoZ = styled.img`
 
 export const TextoAContinerBigCardZ = styled.div`
   width: 100%;
-  display: block; /* Muda de flex para block para funcionar com float */
+  display: block;
 
   &::after {
     content: "";
     display: table;
-    clear: both; /* Limpa o float */
+    clear: both;
   }
 `;

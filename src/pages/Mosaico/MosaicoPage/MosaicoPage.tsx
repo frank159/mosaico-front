@@ -68,7 +68,7 @@ const MosaicoPage: React.FC = () => {
       {onLoading && <LoadingOverlay />}
 
       <S.MainContainer>
-        <S.VectorImage isMobile={OpacityPin} src={pinheiro} alt="pinheiro" />
+        <S.VectorImage $isMobile={OpacityPin} src={pinheiro} alt="pinheiro" />
         <S.SubTitleContainer>
           <S.ContainerTitleA>
             <S.SecaoInicialIcon src={aspas} />

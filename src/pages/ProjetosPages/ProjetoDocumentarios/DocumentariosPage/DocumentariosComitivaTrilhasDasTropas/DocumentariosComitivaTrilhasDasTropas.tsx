@@ -79,7 +79,6 @@ const DocumentarioComitivaTrilhasDasTropas: React.FC = () => {
   }, []);
 
   const handleClose = () => setFullScreenImage(null);
-  // Nova versão pra imagem flutuante
 
   const galeriaFotos = [
     {
@@ -178,7 +177,6 @@ const DocumentarioComitivaTrilhasDasTropas: React.FC = () => {
       <S.Galeria>
         <S.GalleryContainer>
           <S.Gallery>
-            {/* Vertical esquerda */}
             <S.GalleryCard style={{ gridColumn: "3", gridRow: "1" }}>
               <S.Img
                 src={galeriaFotos[0].src}
@@ -192,7 +190,6 @@ const DocumentarioComitivaTrilhasDasTropas: React.FC = () => {
                 onClick={() => setFullScreenImage(galeriaFotos[0].src)}
               />
             </S.GalleryCard>
-            {/* Vertical direita */}
             <S.GalleryCard style={{ gridColumn: "6", gridRow: "1" }}>
               <S.Img
                 src={galeriaFotos[1].src}
@@ -206,7 +203,6 @@ const DocumentarioComitivaTrilhasDasTropas: React.FC = () => {
                 onClick={() => setFullScreenImage(galeriaFotos[1].src)}
               />
             </S.GalleryCard>
-            {/* Horizontal centro cima */}
             <S.GalleryCard style={{ gridColumn: "1 / span 2", gridRow: "1" }}>
               <S.Img
                 src={galeriaFotos[2].src}
@@ -220,7 +216,6 @@ const DocumentarioComitivaTrilhasDasTropas: React.FC = () => {
                 onClick={() => setFullScreenImage(galeriaFotos[2].src)}
               />
             </S.GalleryCard>
-            {/* Horizontal centro baixo */}
             <S.GalleryCard style={{ gridColumn: "4 / 6 ", gridRow: "1" }}>
               <S.Img
                 src={galeriaFotos[3].src}

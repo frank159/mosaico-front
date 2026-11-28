@@ -45,7 +45,6 @@ const plantinha =
 const cooperativa =
   "https://res.cloudinary.com/djg8c78mb/image/upload/v1746324713/cooperativaLogo_yycsv7.png";
 
-//teste
 const LuzCameraEcoAcaoPage: React.FC = () => {
   const handleClick = () => {
     window.open("https://www.graciosapictures.com", "_blank");
@@ -99,7 +98,6 @@ const LuzCameraEcoAcaoPage: React.FC = () => {
     }
   }, [allImagesLoaded]);
 
-  //teste
   useEffect(() => {
     setIsMobile(window.innerWidth <= 768);
     const updateDimensions = () => {

@@ -15,7 +15,6 @@ interface Video {
 
 const FilmeMentesArtificiais: React.FC = () => {
   const [fullScreenImage, setFullScreenImage] = useState<string | null>(null);
-  const [isMobile, setIsMobile] = useState(window.innerWidth <= 768);
   const [selectedVideo, setSelectedVideo] = useState<Video | null>(null);
   const [onLoading, setOnLoading] = useState(true);
 
@@ -26,7 +25,7 @@ const FilmeMentesArtificiais: React.FC = () => {
     if (allImagesLoaded) {
       const timer = setTimeout(() => {
         setOnLoading(false);
-        
+
       }, 500);
 
       return () => clearTimeout(timer);
@@ -52,14 +51,7 @@ const FilmeMentesArtificiais: React.FC = () => {
     src: "https://www.youtube.com/watch?v=VNBxa66Ez_U",
   };
 
-  useEffect(() => {
-    const handleResize = () => setIsMobile(window.innerWidth <= 768);
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
-
   const handleClose = () => setFullScreenImage(null);
-  // Nova versão pra imagem flutuante
 
   return (
     <S.MainContainer>

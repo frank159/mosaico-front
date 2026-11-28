@@ -16,7 +16,7 @@ const ProjetoDocumentarios: React.FC = () => {
     title: string;
     text: string;
     rote?: string;
-    img: string; // Adicionado campo para a imagem
+    img: string;
   }
 
   const [onLoading, setOnLoading] = useState(true);
@@ -28,7 +28,7 @@ const ProjetoDocumentarios: React.FC = () => {
     if (allImagesLoaded) {
       const timer = setTimeout(() => {
         setOnLoading(false);
-        
+
       }, 500);
 
       return () => clearTimeout(timer);

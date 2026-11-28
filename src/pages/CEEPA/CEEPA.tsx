@@ -5,7 +5,7 @@ import useImagesLoaded from "../../hooks/useImagesLoaded";
 import LoadingOverlay from "../../components/LoadingComponente/Loading";
 import ScrollToTop from "../../components/ScrollToTop/ScrollToTop";
 
-// Icon imports
+
 const impactoS =
   "https://res.cloudinary.com/djg8c78mb/image/upload/v1746324727/impacto_social_esc_qqf9vw.png";
 const impactoM =
@@ -17,7 +17,6 @@ const reconhecimento =
 const estrutura =
   "https://res.cloudinary.com/djg8c78mb/image/upload/v1746324729/LOTUS_PRETO_gdyvta.png";
 
-// Photo imports
 const ft1 =
   "https://res.cloudinary.com/djg8c78mb/image/upload/v1746324653/ft1_j0anxj.jpg";
 const ft2 =
@@ -52,7 +51,6 @@ interface Video {
   thumbnail?: string;
 }
 
-// Converts YouTube or Google Drive URLs to embed URLs
 const getEmbedUrl = (src: string) => {
   const ytMatch = src.match(/(?:youtu\.be\/|youtube\.com\/watch\?v=)([^?&]+)/i);
   if (ytMatch && ytMatch[1]) {

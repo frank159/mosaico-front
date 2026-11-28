@@ -10,7 +10,7 @@ export const MainContainer = styled.div`
   display: flex;
   flex-direction: column;
   margin-top: 5vh;
-  overflow-x: hidden; /* Bloqueia a rolagem lateral */
+  overflow-x: hidden;
 
   @media (max-width: 768px) {
     margin-top: 8vh;
@@ -33,7 +33,7 @@ const slideLeft = keyframes`
 `;
 
 export const MosaicoWrapper = styled.div`
-  z-index: 1; /* Menor que o do TitlePage */
+  z-index: 1;
   overflow: hidden;
   width: 100%;
   height: 100%;
@@ -64,21 +64,12 @@ export const TitlePage = styled.h1`
   }
 `;
 
-export const Line1 = styled.div`
-  left: 6rem;
-  top: -1rem;
-  width: 0.5rem;
-  height: 153vh;
+export const Line = styled.div`
+  width: 0.3rem;
+  height: 100% !important;
   border-radius: 10px;
   background-color: #253529;
-`;
-
-export const Line = styled.div`
-  width: 0.3rem; /* Define a largura da linha */
-  height: 100% !important; /* Altura total ou personalizada */
-  border-radius: 10px;
-  background-color: #253529; /* Cor da linha */
-  position: absolute; /* Necessário para o tamanho máximo da linha */
+  position: absolute;
   top: 0;
   left: 3%;
   bottom: 0;
@@ -103,7 +94,7 @@ export const ButtonCard = styled(Button)`
   font-weight: bolder !important;
   font-family: "Arsenal", sans-serif !important;
   &:hover {
-    background-color: #1e2e23 !important; /* Slightly darker shade for hover */
+    background-color: #1e2e23 !important;
     transition: 0.3s ease-in-out;
   }
   @media (max-width: 1224px) {
@@ -123,7 +114,7 @@ export const CardProjeto = styled.div`
   width: 100%;
   height: auto;
   box-sizing: border-box;
-  overflow: hidden; /* Ensure content does not overflow */
+  overflow: hidden;
 
   @media (max-width: 720px) {
     flex-direction: column;
@@ -132,14 +123,6 @@ export const CardProjeto = styled.div`
   }
 
   position: relative;
-`;
-
-export const ContainerButton = styled.div`
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 10vh;
 `;
 
 export const CardMainContainer = styled.div`
@@ -222,8 +205,8 @@ export const CardTextContainerProjeto = styled.div`
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  overflow: hidden; /* Ensure text does not overflow */
-  text-overflow: ellipsis; /* Add ellipsis for overflowed text */
+  overflow: hidden;
+  text-overflow: ellipsis;
 
   @media (max-width: 720px) {
     margin-left: 0;

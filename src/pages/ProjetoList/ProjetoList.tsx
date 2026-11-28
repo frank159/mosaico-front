@@ -44,7 +44,7 @@ const Projetos: React.FC = () => {
   }, [allImagesLoaded]);
 
   const handleProjetoClick = (route: string) => {
-    window.location.href = route; // Redireciona a página para a rota especificada
+    window.location.href = route;
   };
 
   useEffect(() => {

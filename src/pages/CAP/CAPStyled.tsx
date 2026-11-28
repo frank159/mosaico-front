@@ -403,7 +403,7 @@ export const CapLogoList = styled.ul`
   align-items: center;
   justify-content: center;
   gap: 3rem;
-  top: -2rem; /* Adjust position slightly above the logo */
+  top: -2rem;
   @media (max-width: 1224px) {
     height: 40vh;
     position: absolute;
@@ -450,7 +450,7 @@ export const CapLogoListItem = styled.li<CapLogoListItemProps>`
   animation: ${(props) =>
     props.index % 2 === 0 ? slowFloatAnimation : floatAnimation}
     3s ease-in-out infinite;
-  white-space: nowrap; /* Impede a quebra do texto */
+  white-space: nowrap;
 
   @media (max-width: 1224px) {
     font-size: 1.5rem;
